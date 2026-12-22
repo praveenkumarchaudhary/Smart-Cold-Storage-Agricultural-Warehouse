@@ -1,0 +1,22 @@
+{
+    "101": {
+        "id": 101,
+        "name": "Aarav Sharma",
+        "age": 20,
+        "course": "Computer Science"
+    },
+    "102": {
+        "id": 102,
+        "name": "Priya Nair",
+        "age": 19,
+        "course": "Economics",
+        "isActive": true
+    },
+    "103": {
+        "id": 103,
+        "name": "Rohan Verma",
+        "age": 21,
+        "course": "Mechanical Engineering",
+        "isActive": false
+    }
+}
